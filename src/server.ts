@@ -16,7 +16,7 @@ import cors from 'cors';
 
 const app = express()
 const port = process.env.PORT || 3000
-const hostUrl = process.env.HOST_URL || `http://localhost:${port}`
+const hostUrl = process.env.HOST_URL || `https://stock-nse-api.onrender.com/${port}`
 
 // CORS Configuration from environment variables
 // CORS_ORIGINS: Comma-separated list of allowed origins
